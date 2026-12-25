@@ -1,1 +1,1 @@
-{"name": "Meline's Archive", "short_name": "Archive", "start_url": "./", "display": "standalone", "background_color": "#23425e", "theme_color": "#23425e", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Meline's Archive", "short_name": "Archive", "start_url": "./", "display": "standalone", "background_color": "#171516", "theme_color": "#22527f", "icons": [{"src": "icon.png?2", "sizes": "512x512", "type": "image/png"}]}

@@ -1,0 +1,1 @@
+{"name": "Meline's Archive", "short_name": "Archive", "start_url": "./", "display": "standalone", "background_color": "#23425e", "theme_color": "#23425e", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
